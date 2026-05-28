@@ -1,0 +1,8 @@
+{
+  "name": "Clio Chrono: History Schedule & Study Strategist",
+  "description": "An interactive schedule balancing tool enabling history students to map collegiate activities, analyze circadian alertness curves, and deploy microlearning tactics based on clinical pedagogical templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
